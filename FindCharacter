@@ -1,0 +1,11 @@
+class FindCharacter {
+    public List<Integer> findWordsContaining(String[] words, char x) {
+        List<Integer> list=new ArrayList<Integer>();
+        String s=x+"";
+        int len=words.length;
+        for(int i=0;i<len;i++){
+            if(words[i].contains(s))list.add(i);
+        }
+        return list;
+    }
+}
